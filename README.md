@@ -71,8 +71,8 @@ moves history a second time.
 ## Scope
 
 Synthetic data, plain SQL, no application framework. Tax is the clearest example; the shape is
-everywhere. Price bands, commission tiers, discount rules, risk categories, clinical reference
-ranges, anything a report reads at display time instead of recording at write time. Merging two
+everywhere. Price bands, commission tiers, discount rules, credit limits, risk categories,
+anything a report reads at display time instead of recording at write time. Merging two
 duplicate customer records is the same failure wearing different clothes: history gets
 re-pointed to a record that did not exist when the history was made.
 

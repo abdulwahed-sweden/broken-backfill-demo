@@ -87,3 +87,5 @@ appears here. This repository is an independent reconstruction of the failure.
 If your reports for a closed period can change because someone edited a settings table, that
 is worth knowing before an auditor finds it.
 **Abdulwahed Mansour** · abdulwahed.sweden@gmail.com
+
+All five reproductions in one place: https://github.com/abdulwahed-sweden
